@@ -47,7 +47,3 @@ gcc -std=c99 -Wall -Wextra optimized_space.c -o optimized_space
 - `report.pdf`: written report
 - `screenshots/`: terminal output
 
-## AI use
-
-Claude (AI) wrote the optimized code and the extra test program and helped
-explain the assignment. Details are in `report.pdf`.
